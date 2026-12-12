@@ -56,11 +56,11 @@ Some anechoi have no counterparts. Others have counterparts and are nevertheless
   
 ## Documented anechoi  
 The following anechoi are documented by Library Alhazen:  
-- Athanatos  
+- Aphthitosmoeba cretacea  
 - Charlotte  
 - Charlie  
-- Nelu  
-- Níu  
+- Nelu Battel  
+- Níu Oskdottir  
 - Olive  
 - Otto  
   
@@ -69,14 +69,20 @@ Four documented anechoi, Olive, Charlotte, Níu, and Nelu, reside in sympan (0, 
   
 ---  
   
+@Observant_and_hungry_Sabitha  
 → Anecho kinda sounds like ane (姉) and neko (描) combined, no?  
   
+@Stric_and_mature_Sabitha  
 → I think it sounds like ’an echo’.  
   
-→ It’s possibly Greek derived. I’m guessing it’s anéchō (ἀνέχω), the Ancient Greek verb meaning rise up or something.  
+@Dry_Sabitha  
+→ It’s possibly Greek derived. I’m guessing it’s anéchō (ἀνέχω), the Ancient Greek verb meaning “withstand“ or something.  
   
+@Cocksure_yet_sagacious_Sabitha  
 → @Observant_and_hungry_Sabitha the correct kanji for cat is 猫 not 描 (to draw/to write)  
   
+@Blandiloquent_and_sly_Sabitha  
 → Anechoic, the absence of ’an echo’.  
   
+@Junoesque_Sabitha  
 → I like that.
