@@ -43,7 +43,7 @@ Al-Haytham c is the second planet in the Al-Haytham system and the largest of it
   
 Al-Haytham c possesses a substantial atmosphere composed primarily of nitrogen, with argon, carbon dioxide, and water vapor as secondary constituents and only trace free oxygen. Its atmospheric pressure averages 1.08 bar at the reference surface level. The planet has extensive liquid-water reservoirs, including oceans and inland seas, as well as continental landmasses. Its equilibrium temperature is approximately 257 K, with a mean surface temperature near 288 K owing to the atmospheric greenhouse effect.  
   
-Despite its stable climate, Al-Haytham c has no native biosphere. Its continents are barren, with no soils, and its oceans are biologically sterile. It is the principal habitable world of the system.  
+Despite its stable climate, Al-Haytham c has no native biosphere. Its continents are barren, with no soils, and its oceans are biologically sterile.  
   
 ### Al-Haytham d  
 Al-Haytham d is the outermost confirmed planet in the system. It is a gas giant with a mass of 0.71 Jupiter masses and a mean radius of 0.96 Jupiter radii. It orbits the host star at a semimajor axis of 2.84 AU, completing one revolution every 1,928 days.  
