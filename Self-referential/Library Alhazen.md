@@ -10,7 +10,7 @@ Library Alhazen occupies a single artificial megastructure orbiting Al-Haytham. 
   
 The megastructure periodically adjusts its orbit through [manokinetic](../133.43/Manokinesis.md) [armature programs](../133.43/Armature.md#As%20a%20program) to maintain alignment with the [institution’s calendar](./Library%20Alhazen%EA%9E%89Alima.md).  
   
-The institution maintains connections between different [sympanta](../523/Sympan.md) through [wormholes](../523/Wormhole.md), allowing it to conduct activities across different domains of the universe.  
+The institution maintains connections between different worlds and [sympanta](../523/Sympan.md) through [wormholes](../523/Wormhole.md), allowing it to conduct activities across the universe.  
   
 ## Governance  
 Library Alhazen is governed by its founder, Sabitha, and Library Alhazen Administration. Both are responsible for establishing and maintaining laws and ensuring the safety of the institution’s inhabitants.  
@@ -31,9 +31,4 @@ Library Alhazen maintains an extensive collection of articles, documents, record
   
 The institution also accepts contributions from visitors, including personal accounts and descriptions of their own thoughts and experiences. Such contributions provide information that cannot be obtained through external observation alone.  
   
-Library Alhazen does not distribute its collections outside its infrastructure. Nevertheless, efforts are made to make its documentation understandable across [common languages](../410/Systematic%20linguistic%20resemblance.md).  
-  
-### Related articles  
-- [Al-Haytham](../523/Al-Haytham.md)  
-- [institution’s calendar](./Library%20Alhazen%EA%9E%89Alima.md)  
-- [Library Alhazen꞉Workforce](./Library%20Alhazen%EA%9E%89Workforce.md)
+Library Alhazen does not distribute its collections outside its infrastructure. Nevertheless, efforts are made to make its documentation understandable across [common languages](../410/Systematic%20linguistic%20resemblance.md).
