@@ -53,4 +53,8 @@ Titles may reflect differences in the institutional standing of staff members. T
   
 Library Alhazen Administration oversees the recognition and modification of titles and determines their associated administrative implications.  
   
-The institutional standing represented by a title should be distinguished from the personal characteristics of its holder. A higher or lower standing does not necessarily establish an individual’s intellectual capabilities, personal worth, or overall suitability for every institutional activity.
+The institutional standing represented by a title should be distinguished from the personal characteristics of its holder. A higher or lower standing does not necessarily establish an individual’s intellectual capabilities, personal worth, or overall suitability for every institutional activity.  
+  
+### Related articles  
+- [Library Alhazen꞉Workforce](./Library%20Alhazen%EA%9E%89Workforce.md)  
+- [Library Alhazen꞉List of titles](./Library%20Alhazen%EA%9E%89List%20of%20titles.md)
