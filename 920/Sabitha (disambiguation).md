@@ -20,5 +20,5 @@ Sabitha may also refer to:
 - Sabitha (-2, 0, 0)  
 - Sabita (0, 2, 0)  
 - Savitri (0, -2, 0)  
-- Sabitha (0, 0, 2)  
-- Saba (0, 0, -2)  
+- Sabbs (0, 0, 2)  
+- Saba (0, 0, -2)
