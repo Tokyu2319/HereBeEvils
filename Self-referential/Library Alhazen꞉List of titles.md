@@ -1,9 +1,7 @@
 ---
 share: true
 ---
-This article contains a list of titles used by the staff members of [Library Alhazen](./Library%20Alhazen.md). Each title serves as an individual identifier and generally describes distinguishing aspects of its holder’s personality, behavioral characteristics, or disposition.  
-  
-Titles may differ in their composition, descriptive characteristics, and institutional standing. Some titles may also be associated with particular responsibilities or levels of authority within the Library.  
+This article contains a list of titles used by the staff members of [Library Alhazen](./Library%20Alhazen.md).  
   
 The list is intended to document individual titles rather than provide comprehensive biographies of their holders.  
   
@@ -26,7 +24,7 @@ The following titles are currently recognized within Library Alhazen.
 - Culinarian and savoury Sabitha  
   
 ### D  
-- Down-to-earth, humble, yet irrational  Sabitha  
+- Down-to-earth, humble, yet irrational Sabitha  
 - Dry Sabitha  
 - Dynamic, masochistic, and creative Sabitha  
   
@@ -34,14 +32,17 @@ The following titles are currently recognized within Library Alhazen.
 - Effulgent and spontaneous Sabitha   
   
 ### F  
+- Feline-enchanted and devout Sabitha  
 - Forward-thinking, overthinking, and perfective Sabitha  
 - Forward-thinking and inventive Sabitha  
   
 ### G  
 - Gregarious, energetic, mischievous Sabitha  
+- Glass Sabitha  
   
 ### H  
 - Honest and trustworthy Sabitha  
+- Horrorphilic and exploratory Sabitha  
 - Holistic, fixated, and intrepid Sabitha  
   
 ### I  
@@ -70,14 +71,14 @@ The following titles are currently recognized within Library Alhazen.
 - Overzealous but comedic Sabitha  
   
 ### P  
--   
 - Pursuing apotheosis Sabitha  
   
 ### Q  
 - Quiescent and tableau Sabitha  
+- Quintessential Sabitha  
   
 ### R  
-- Really, actually, and truly Sabitha  
+- Rakish, gripping, and neonatal Sabitha  
 - Riddling and puzzling Sabitha  
 - Rhyming and rhythmical Sabitha  
   
@@ -88,7 +89,7 @@ The following titles are currently recognized within Library Alhazen.
 - Sunny and straight man Sabitha  
   
 ### T  
-- Tainted, sharp, deadly Sabitha  
+- Tainted, sharp, and deadly Sabitha  
   
 ### U  
 - Ubiquitous and sneaky Sabitha  
@@ -97,6 +98,7 @@ The following titles are currently recognized within Library Alhazen.
 - Very fine Sabitha  
   
 ### W  
+- Weapon Sabitha  
 - Wayward and difficult Sabitha  
   
 ### X  
@@ -114,22 +116,26 @@ This section contains titles that are no longer in current use or have been repl
 ### C  
   
 - Culinarian Sabitha — Replaced by *Culinarian and savoury Sabitha*  
+  
+###  
+- Effulgent Sabitha — Replaced by *Effulgent and spontaneous Sabitha*  
+  
 ### F  
-- Fine Sabitha — Replaced by *Very fine Sabitha*.  
+- Fine Sabitha — Replaced by *Very fine Sabitha*  
   
 ### P  
-- Proactive Sabitha — Replaced by *Submissive and proactive Sabitha*.  
+- Proactive Sabitha — Replaced by *Submissive and proactive Sabitha*  
   
 ### R  
-- Riddling Sabitha — Replaced by *Riddling and puzzling Sabitha*.  
-- Rhyming Sabitha — Replaced by *Rhyming and rhythmical Sabitha*.  
+- Riddling Sabitha — Replaced by *Riddling and puzzling Sabitha*  
+- Rhyming Sabitha — Replaced by *Rhyming and rhythmical Sabitha*  
   
 ### S  
-- Slothful and carefree Sabitha — Replaced by *Library Alhazen’s Saba* following an administrative demotion.  
+- Slothful and carefree Sabitha — Replaced by *Library Alhazen’s Saba* following an administrative demotion  
   
 ### Z  
   
-- Zoophilic Sabitha — Replaced by *Zoophilic and denying Sabitha*.  
+- Zoophilic Sabitha — Replaced by *Zoophilic and denying Sabitha*  
   
 ## Unassigned titles  
 This section contains titles with no current holder.  

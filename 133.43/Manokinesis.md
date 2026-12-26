@@ -4,7 +4,7 @@ share: true
 > [!note]  
 > *The information presented in this article is information provided from <img src="../Active%20armatures/Minormemorylossmandelbrot.jpg" width="12"> Ramanujan.*  
   
-**Manokinesis** is the thaumical practice of stabilizing and manipulating [manon](./Manon.md) under a [cogito](../120/Cogito.md) or an armature. It allows practitioners to suspend the natural metastability of manon and impose controlled properties upon it, enabling the exertion of attractive forces independently of the particle’s natural destabilization.  
+**Manokinesis** is the thaumical practice of stabilizing and manipulating [manon](./Manon.md) under a [cogito](../120/Cogito.md) or an [armature](./Armature.md). It allows practitioners to suspend the natural metastability of manon and impose controlled properties upon it, enabling the exertion of attractive forces independently of the particle’s natural destabilization.  
   
 ## Contents  
 - [Stabilization](Manokinesis.md#Stabilization)  
@@ -107,7 +107,7 @@ The ability to apply force to specific locations also allows practitioners to ar
 Fine control acts exclusively on the fabric of space. The precise mechanism by which this affects matter has not been determined.  
   
 ### Susceptibility  
-Fine-controlled manon is susceptible to other manon fields. It is also susceptible to electromagnetic radiation of the highest frequencies, such as gamma rays, which destabilize the manon particles. The surrounding influence radius is not itself affected.  
+Fine-controlled manon is susceptible to other manon fields. It is also susceptible to electromagnetic radiation of the lowest frequencies, such as ELF waves, which destabilize the manon particles. The surrounding influence radius is not itself affected.  
   
 ### Very fine control  
 **Very fine control** is fine control with an influence radius of approximately 10<sup>10<sup>72</sup></sup> &#215; 12<sup>&#8722;1</sup> meters. It has the same properties and susceptibilities as fine control. It is the tier used for [intersympantic travel](../523/Wormhole.md#Intersympantic%20travel).

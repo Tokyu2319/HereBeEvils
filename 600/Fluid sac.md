@@ -31,8 +31,11 @@ Once the intended matter has been created, the practitioner tears apart the flui
   
 ---  
   
+@Glass_Sabitha  
 → @Culinarian_and_savoury_Sabitha is this how you make your meats and sausages?  
   
+@Culinarian_and_savoury_Sabitha  
 → Why yes! I’m quite proud of it!  
   
+@Glass_Sabitha  
 → That’s why you’re savory…
