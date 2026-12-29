@@ -1,7 +1,7 @@
 ---
 share: true
 ---
-An **anecho** (/aˈne.kho/) is a [being](../120/Being.md) born with a birthmark and an ability that [Library Alhazen](../Self-referential/Library%20Alhazen.md) cannot explain within its current understanding of physics and thaumics. Some anechoi also lack [counterparts](../523/Sympan.md#Counterparts), though this is not required.  
+An **anecho** (/aˈne.kho/) is a [being](../120/Being.md) born with a birthmark and an ability that [Library Alhazen](../Self-referential/Library%20Alhazen.md) cannot explain within its current understanding of physics and thaumics. Some anechoi also lack [counterparts](../523/Sympan.md#Counterparts), though this does not seem to be required.  
   
 ## Contents  
 - [Birthmarks](Anecho.md#Birthmarks)  
@@ -11,7 +11,6 @@ An **anecho** (/aˈne.kho/) is a [being](../120/Being.md) born with a birthmark 
 - [Counterparts](Anecho.md#Counterparts)  
 - [Documented anechoi](Anecho.md#Documented%20anechoi)  
 - [Distribution](Anecho.md#Distribution)  
-  
   
 ## Birthmarks  
 Every anecho is born with a single **anecho birthmark**. The presence of a birthmark is regarded as proof that its bearer is an anecho (see [Charlotte](../920/Charlotte%20(anecho).md)).  
